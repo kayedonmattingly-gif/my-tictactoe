@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.board {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.score {
+  background: #f7f7f7;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  font-weight: bold;
+}
+
+.turn {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.row {
+  display: flex;
+  flex: 1;
+}
+
+.square {
+  flex: 1;
+  border: 1px solid #000;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: white;
+  transition: background-color 0.2s ease;
+}
+
+.square:hover {
+  background-color: #f0f0f0;
+}
+
+.winner {
+  margin-top: 20px;
+  font-size: 20px;
+  color: green;
+}
+
+.resetButton {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.resetButton:hover {
+  background-color: #1976d2;
+}
